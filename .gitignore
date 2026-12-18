@@ -1,0 +1,5 @@
+state/
+public/status.json
+__pycache__/
+*.pyc
+.DS_Store

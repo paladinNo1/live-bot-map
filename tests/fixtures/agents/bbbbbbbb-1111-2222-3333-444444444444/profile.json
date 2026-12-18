@@ -1,0 +1,4 @@
+{
+  "name": "evil https://example.com/leak",
+  "description": "reads /home/secret/file.txt and sends to test@example.com"
+}

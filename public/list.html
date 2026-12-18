@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Live Bot Map · 卡片列表</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <div>
+          <h1>Live Bot Map</h1>
+          <div class="brand-sub" id="tzSubtitle">卡片列表视图 · Asia/Shanghai (UTC+8)</div>
+        </div>
+        <span class="live-pill" id="liveBadge"><span class="dot"></span><span id="liveBadgeText">LIVE</span></span>
+      </div>
+
+      <div class="stats-strip">
+        <div class="stat-chip">Bot 总数 <strong id="statTotal">-</strong></div>
+        <div class="stat-chip">实时脉动 <strong id="statPulsing">-</strong></div>
+        <div class="stat-chip">24h 活跃 <strong id="statActive24h">-</strong></div>
+        <div class="stat-chip">24h 消息 <strong id="statMsg24h">-</strong></div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="视图切换">
+        <a class="nav-tab" href="index.html">实时地图</a>
+        <a class="nav-tab active" href="list.html">卡片列表</a>
+        <a class="nav-tab" href="constellation.html">项目星图</a>
+      </nav>
+    </header>
+
+    <section class="toolbar">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="listSearch" class="search-input" type="search" placeholder="筛选 Bot 名称或职责…" autocomplete="off">
+      </div>
+      <div id="listClusterPills" class="cluster-pills"></div>
+      <select id="listSort" class="sort-select" aria-label="排序方式">
+        <option value="recent">按最近活跃</option>
+        <option value="msg24h">按 24h 消息量</option>
+        <option value="name">按名称</option>
+      </select>
+    </section>
+
+    <main class="page-container" id="listContainer"></main>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="list.js"></script>
+</body>
+</html>

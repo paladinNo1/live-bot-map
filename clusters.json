@@ -1,0 +1,65 @@
+{
+  "clusters": [
+    {
+      "id": "port-product",
+      "name": "港口产品",
+      "color": "#38bdf8",
+      "bots": [
+        "41f786b5",
+        "4dad5b79"
+      ]
+    },
+    {
+      "id": "procurement",
+      "name": "设备采购",
+      "color": "#f59e0b",
+      "bots": [
+        "35b2597e",
+        "5b65b4f5"
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "技术研发",
+      "color": "#a78bfa",
+      "bots": [
+        "c268cda6"
+      ]
+    },
+    {
+      "id": "exam",
+      "name": "试卷工具",
+      "color": "#34d399",
+      "bots": [
+        "03f10225",
+        "29b4e5fc"
+      ]
+    },
+    {
+      "id": "ras",
+      "name": "RAS 伙伴",
+      "color": "#f472b6",
+      "bots": [
+        "822a125d",
+        "8a2e43db",
+        "e2043781"
+      ]
+    },
+    {
+      "id": "ops-life",
+      "name": "Bot 管理与生活",
+      "color": "#60a5fa",
+      "bots": [
+        "109e8cd3",
+        "1390ee24",
+        "1beb782a"
+      ]
+    },
+    {
+      "id": "other",
+      "name": "其他 / 未分组",
+      "color": "#94a3b8",
+      "bots": []
+    }
+  ]
+}

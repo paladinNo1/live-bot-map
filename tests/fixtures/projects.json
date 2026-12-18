@@ -1,0 +1,12 @@
+{
+  "projects": [
+    {
+      "id": "secret-proj",
+      "name": "Secret Project",
+      "color": "#f43f5e",
+      "bots": [
+        "aaaaaaaa"
+      ]
+    }
+  ]
+}
