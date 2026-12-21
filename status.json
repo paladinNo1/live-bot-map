@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T11:21:28+08:00",
-  "generated_at_ms": 1797823288561,
+  "generated_at": "2026-12-21T11:23:57+08:00",
+  "generated_at_ms": 1797823437814,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
-    "pulsing_bots": 0,
-    "active_24h_bots": 4,
-    "messages_1h": 10,
-    "messages_24h": 15,
+    "pulsing_bots": 1,
+    "active_24h_bots": 5,
+    "messages_1h": 14,
+    "messages_24h": 19,
     "total_routines": 0
   },
   "clusters": [
@@ -53,7 +53,7 @@
       "name": "Bot 管理与生活",
       "color": "#60a5fa",
       "bot_count": 3,
-      "active_24h_count": 1
+      "active_24h_count": 2
     },
     {
       "id": "other",
@@ -245,13 +245,13 @@
       "name": "Live Bot Map",
       "role": "Builds and keeps running a live, animated map of every bot you run, grouped by role, with an activity ticker…",
       "cluster": "ops-life",
-      "state": "dim",
+      "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797586065198,
-      "last_active_iso": "2026-12-18T17:27:45+08:00",
-      "messages_1h": 0,
-      "messages_24h": 0,
-      "messages_7d": 12,
+      "last_active_ms": 1797823431229,
+      "last_active_iso": "2026-12-21T11:23:51+08:00",
+      "messages_1h": 4,
+      "messages_24h": 4,
+      "messages_7d": 16,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -275,6 +275,14 @@
   ],
   "projects": [],
   "ticker": [
+    {
+      "bot_id": "1390ee24",
+      "bot_name": "Live Bot Map",
+      "cluster": "ops-life",
+      "label": "Posted a reply",
+      "ts_ms": 1797823431229,
+      "ts_iso": "2026-12-21T11:23:51+08:00"
+    },
     {
       "bot_id": "5b65b4f5",
       "bot_name": "采购助手",
@@ -314,14 +322,6 @@
       "label": "Posted a reply",
       "ts_ms": 1797638286890,
       "ts_iso": "2026-12-19T07:58:06+08:00"
-    },
-    {
-      "bot_id": "1390ee24",
-      "bot_name": "Live Bot Map",
-      "cluster": "ops-life",
-      "label": "Posted a reply",
-      "ts_ms": 1797586065198,
-      "ts_iso": "2026-12-18T17:27:45+08:00"
     },
     {
       "bot_id": "109e8cd3",
