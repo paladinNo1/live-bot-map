@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T11:56:58+08:00",
-  "generated_at_ms": 1797825418729,
+  "generated_at": "2026-12-21T12:24:41+08:00",
+  "generated_at_ms": 1797827081331,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
     "pulsing_bots": 0,
-    "active_24h_bots": 5,
-    "messages_1h": 9,
-    "messages_24h": 20,
+    "active_24h_bots": 6,
+    "messages_1h": 5,
+    "messages_24h": 24,
     "total_routines": 0
   },
   "clusters": [
@@ -39,7 +39,7 @@
       "name": "试卷工具",
       "color": "#34d399",
       "bot_count": 2,
-      "active_24h_count": 1
+      "active_24h_count": 2
     },
     {
       "id": "ras",
@@ -121,7 +121,7 @@
       "doing": "Posted a reply",
       "last_active_ms": 1797822281304,
       "last_active_iso": "2026-12-21T11:04:41+08:00",
-      "messages_1h": 4,
+      "messages_1h": 0,
       "messages_24h": 7,
       "messages_7d": 67,
       "routines_count": 0,
@@ -165,13 +165,13 @@
       "name": "试卷小程序",
       "role": "专门负责「试卷小程序」项目：做一个微信小程序，上传英语空白试卷（Word），并提供下载。",
       "cluster": "exam",
-      "state": "dim",
+      "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797638286890,
-      "last_active_iso": "2026-12-19T07:58:06+08:00",
-      "messages_1h": 0,
-      "messages_24h": 0,
-      "messages_7d": 52,
+      "last_active_ms": 1797826165647,
+      "last_active_iso": "2026-12-21T12:09:25+08:00",
+      "messages_1h": 4,
+      "messages_24h": 4,
+      "messages_7d": 56,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -249,7 +249,7 @@
       "doing": "Posted a reply",
       "last_active_ms": 1797823579824,
       "last_active_iso": "2026-12-21T11:26:19+08:00",
-      "messages_1h": 5,
+      "messages_1h": 1,
       "messages_24h": 5,
       "messages_7d": 17,
       "routines_count": 0,
@@ -275,6 +275,14 @@
   ],
   "projects": [],
   "ticker": [
+    {
+      "bot_id": "29b4e5fc",
+      "bot_name": "试卷小程序",
+      "cluster": "exam",
+      "label": "Posted a reply",
+      "ts_ms": 1797826165647,
+      "ts_iso": "2026-12-21T12:09:25+08:00"
+    },
     {
       "bot_id": "1390ee24",
       "bot_name": "Live Bot Map",
@@ -314,14 +322,6 @@
       "label": "Posted a reply",
       "ts_ms": 1797811537658,
       "ts_iso": "2026-12-21T08:05:37+08:00"
-    },
-    {
-      "bot_id": "29b4e5fc",
-      "bot_name": "试卷小程序",
-      "cluster": "exam",
-      "label": "Posted a reply",
-      "ts_ms": 1797638286890,
-      "ts_iso": "2026-12-19T07:58:06+08:00"
     },
     {
       "bot_id": "109e8cd3",
