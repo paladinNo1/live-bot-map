@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Live Bot Map · 项目星图</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell map-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <div>
+          <h1>Live Bot Map</h1>
+          <div class="brand-sub" id="tzSubtitle">项目星图 · Asia/Shanghai (UTC+8)</div>
+        </div>
+        <span class="live-pill" id="liveBadge"><span class="dot"></span><span id="liveBadgeText">LIVE</span></span>
+      </div>
+
+      <div class="stats-strip">
+        <div class="stat-chip">已公开项目 <strong id="statProjects">0</strong></div>
+        <div class="stat-chip">关联 Bot <strong id="statLinkedBots">0</strong></div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="视图切换">
+        <a class="nav-tab" href="index.html">实时地图</a>
+        <a class="nav-tab" href="list.html">卡片列表</a>
+        <a class="nav-tab active" href="constellation.html">项目星图</a>
+      </nav>
+    </header>
+
+    <main class="constellation-stage" id="constellationStage">
+      <canvas id="constellationCanvas" style="display:none;width:100%;height:100%;"></canvas>
+      <div id="constellationEmpty" class="empty-state">
+        <h2>No bots linked yet</h2>
+        <p>当前未启用公开项目展示（<code>published_projects.json</code> 为空），因此项目星图暂无已关联的 Bot。你可以随时切换到「实时地图」或「卡片列表」查看全部 Bot。</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="constellation.js"></script>
+</body>
+</html>

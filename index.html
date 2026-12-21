@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Live Bot Map · 实时 Bot 地图</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell map-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <div>
+          <h1>Live Bot Map</h1>
+          <div class="brand-sub" id="tzSubtitle">实时动态星图 · Asia/Shanghai (UTC+8)</div>
+        </div>
+        <span class="live-pill" id="liveBadge"><span class="dot"></span><span id="liveBadgeText">LIVE</span></span>
+      </div>
+
+      <div class="stats-strip" id="statsStrip">
+        <div class="stat-chip">Bot 总数 <strong id="statTotal">-</strong></div>
+        <div class="stat-chip">实时脉动 <strong id="statPulsing">-</strong></div>
+        <div class="stat-chip">24h 活跃 <strong id="statActive24h">-</strong></div>
+        <div class="stat-chip">24h 消息 <strong id="statMsg24h">-</strong></div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="视图切换">
+        <a class="nav-tab active" href="index.html">实时地图</a>
+        <a class="nav-tab" href="list.html">卡片列表</a>
+        <a class="nav-tab" href="constellation.html">项目星图</a>
+      </nav>
+    </header>
+
+    <section class="toolbar">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" class="search-input" type="search" placeholder="搜索 Bot 名称或职责…" autocomplete="off">
+        <div id="searchResults" class="search-results"></div>
+      </div>
+      <div id="clusterPills" class="cluster-pills"></div>
+      <button id="resetViewBtn" class="btn-ghost" type="button">重置视角</button>
+    </section>
+
+    <main class="map-stage">
+      <canvas id="mapCanvas" aria-label="Live Bot Map Canvas"></canvas>
+
+      <aside id="botCardPopup" class="bot-card-popup" aria-live="polite">
+        <div class="popup-header">
+          <div>
+            <div class="popup-title" id="popupName">-</div>
+            <div class="popup-id" id="popupId">#--------</div>
+          </div>
+          <button id="popupCloseBtn" class="popup-close" type="button" aria-label="关闭">×</button>
+        </div>
+        <div class="popup-badges" id="popupBadges"></div>
+        <div class="popup-role" id="popupRole"></div>
+        <div class="popup-doing" id="popupDoing"></div>
+        <div class="popup-metrics">
+          <div class="metric-box"><div class="val" id="popupM1h">0</div><div class="lbl">1h 消息</div></div>
+          <div class="metric-box"><div class="val" id="popupM24h">0</div><div class="lbl">24h 消息</div></div>
+          <div class="metric-box"><div class="val" id="popupRoutines">0</div><div class="lbl">定时任务</div></div>
+        </div>
+        <div class="popup-time" id="popupTime"></div>
+      </aside>
+
+      <div class="map-legend">
+        <span class="legend-item"><span class="legend-dot pulsing"></span>10 分钟内活跃</span>
+        <span class="legend-item"><span class="legend-dot glowing"></span>24 小时内活跃</span>
+        <span class="legend-item"><span class="legend-dot dim"></span>更早 / 待机</span>
+      </div>
+    </main>
+
+    <footer class="ticker-bar">
+      <span class="ticker-label">动态流</span>
+      <div id="tickerTrack" class="ticker-track"></div>
+    </footer>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="map.js"></script>
+</body>
+</html>

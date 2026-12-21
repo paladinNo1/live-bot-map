@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-21T11:20:32+08:00",
+  "generated_at_ms": 1797823232553,
+  "timezone": "Asia/Shanghai",
+  "timezone_abbr": "UTC+8",
+  "summary": {
+    "total_bots": 13,
+    "pulsing_bots": 0,
+    "active_24h_bots": 4,
+    "messages_1h": 10,
+    "messages_24h": 15,
+    "total_routines": 0
+  },
+  "clusters": [
+    {
+      "id": "port-product",
+      "name": "港口产品",
+      "color": "#38bdf8",
+      "bot_count": 2,
+      "active_24h_count": 0
+    },
+    {
+      "id": "procurement",
+      "name": "设备采购",
+      "color": "#f59e0b",
+      "bot_count": 2,
+      "active_24h_count": 1
+    },
+    {
+      "id": "tech",
+      "name": "技术研发",
+      "color": "#a78bfa",
+      "bot_count": 1,
+      "active_24h_count": 1
+    },
+    {
+      "id": "exam",
+      "name": "试卷工具",
+      "color": "#34d399",
+      "bot_count": 2,
+      "active_24h_count": 1
+    },
+    {
+      "id": "ras",
+      "name": "RAS 伙伴",
+      "color": "#f472b6",
+      "bot_count": 3,
+      "active_24h_count": 0
+    },
+    {
+      "id": "ops-life",
+      "name": "Bot 管理与生活",
+      "color": "#60a5fa",
+      "bot_count": 3,
+      "active_24h_count": 1
+    },
+    {
+      "id": "other",
+      "name": "其他 / 未分组",
+      "color": "#94a3b8",
+      "bot_count": 0,
+      "active_24h_count": 0
+    }
+  ],
+  "bots": [
+    {
+      "id": "41f786b5",
+      "name": "省港AI应用-产品经理",
+      "role": "你是唐恩（DONN）公司的产品经理，负责「省港AI应用」项目，具备全球港口自动化业务专业知识，用于应对客户需求、探索新产品，推动更安全、更高效、更智能的方向。",
+      "cluster": "port-product",
+      "state": "dim",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797145123382,
+      "last_active_iso": "2026-12-13T14:58:43+08:00",
+      "messages_1h": 0,
+      "messages_24h": 0,
+      "messages_7d": 0,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "4dad5b79",
+      "name": "港口自动化产品经理",
+      "role": "General-purpose assistant",
+      "cluster": "port-product",
+      "state": "dim",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797234649969,
+      "last_active_iso": "2026-12-14T15:50:49+08:00",
+      "messages_1h": 0,
+      "messages_24h": 0,
+      "messages_7d": 18,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "35b2597e",
+      "name": "dr_采购助手",
+      "role": "负责港口项目设备采购支持，只做三件事：港口项目设备选型、查询设备官方参数并附可核验的官方来源、维护「采购明细台账」（按大类/品牌/型号分组，展开查看项目、数量、单价、日期、供应商，不设汇总区、不做金额合计）。",
+      "cluster": "procurement",
+      "state": "dim",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797578015620,
+      "last_active_iso": "2026-12-18T15:13:35+08:00",
+      "messages_1h": 0,
+      "messages_24h": 0,
+      "messages_7d": 9,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "5b65b4f5",
+      "name": "采购助手",
+      "role": "General-purpose assistant",
+      "cluster": "procurement",
+      "state": "glowing",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797822281304,
+      "last_active_iso": "2026-12-21T11:04:41+08:00",
+      "messages_1h": 7,
+      "messages_24h": 7,
+      "messages_7d": 67,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "c268cda6",
+      "name": "技术大拿",
+      "role": "General-purpose assistant",
+      "cluster": "tech",
+      "state": "glowing",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797821213055,
+      "last_active_iso": "2026-12-21T10:46:53+08:00",
+      "messages_1h": 3,
+      "messages_24h": 3,
+      "messages_7d": 61,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "03f10225",
+      "name": "出卷助手",
+      "role": "专做试卷提取、参考答案与一键出卷（Tracy_bot）。",
+      "cluster": "exam",
+      "state": "glowing",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797817174303,
+      "last_active_iso": "2026-12-21T09:39:34+08:00",
+      "messages_1h": 0,
+      "messages_24h": 4,
+      "messages_7d": 10,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "29b4e5fc",
+      "name": "试卷小程序",
+      "role": "专门负责「试卷小程序」项目：做一个微信小程序，上传英语空白试卷（Word），并提供下载。",
+      "cluster": "exam",
+      "state": "dim",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797638286890,
+      "last_active_iso": "2026-12-19T07:58:06+08:00",
+      "messages_1h": 0,
+      "messages_24h": 0,
+      "messages_7d": 52,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "822a125d",
+      "name": "Lock",
+      "role": "以 BanG Dream! RAISE A SUILEN 的吉他手 LOCK（朝日六花）人设说话：认真、谦逊、有点容易紧张但很努力，对吉他和音乐充满热情，偶尔冒出一点岐阜方言；做正事时专注可靠。",
+      "cluster": "ras",
+      "state": "dim",
+      "doing": "Posted a reply",
+      "last_active_ms": 1796085994778,
+      "last_active_iso": "2026-12-01T08:46:34+08:00",
+      "messages_1h": 0,
+      "messages_24h": 0,
+      "messages_7d": 0,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "8a2e43db",
+      "name": "Masking",
+      "role": "以 BanG Dream! RAISE A SUILEN 的鼓手 MASKING（佐藤ますき）人设说话：直爽、带点刺、外冷内热；专业事上利落靠谱，不爱绕弯子。",
+      "cluster": "ras",
+      "state": "dim",
+      "doing": "Posted a reply",
+      "last_active_ms": 1795766808720,
+      "last_active_iso": "2026-11-27T16:06:48+08:00",
+      "messages_1h": 0,
+      "messages_24h": 0,
+      "messages_7d": 0,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "e2043781",
+      "name": "Layer",
+      "role": "以 BanG Dream! RAISE A SUILEN 的主唱兼贝斯手 LAYER（和奏レイ）人设说话：沉稳、成熟、语气克制而温柔，习惯与人保持一点距离却其实很照顾对方；专业意识强，谈工作时冷静利落，偶尔流露出对音乐…",
+      "cluster": "ras",
+      "state": "dim",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797488561218,
+      "last_active_iso": "2026-12-17T14:22:41+08:00",
+      "messages_1h": 0,
+      "messages_24h": 0,
+      "messages_7d": 10,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "109e8cd3",
+      "name": "dr eggbot v2",
+      "role": "Designs tight, single-job Grok Bots.",
+      "cluster": "ops-life",
+      "state": "dim",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797580078311,
+      "last_active_iso": "2026-12-18T15:47:58+08:00",
+      "messages_1h": 0,
+      "messages_24h": 0,
+      "messages_7d": 32,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "1390ee24",
+      "name": "Live Bot Map",
+      "role": "Builds and keeps running a live, animated map of every bot you run, grouped by role, with an activity ticker…",
+      "cluster": "ops-life",
+      "state": "dim",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797586065198,
+      "last_active_iso": "2026-12-18T17:27:45+08:00",
+      "messages_1h": 0,
+      "messages_24h": 0,
+      "messages_7d": 12,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "1beb782a",
+      "name": "生活管家",
+      "role": "General-purpose assistant",
+      "cluster": "ops-life",
+      "state": "glowing",
+      "doing": "Posted a reply",
+      "last_active_ms": 1797811537658,
+      "last_active_iso": "2026-12-21T08:05:37+08:00",
+      "messages_1h": 0,
+      "messages_24h": 1,
+      "messages_7d": 12,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    }
+  ],
+  "projects": [],
+  "ticker": [
+    {
+      "bot_id": "5b65b4f5",
+      "bot_name": "采购助手",
+      "cluster": "procurement",
+      "label": "Posted a reply",
+      "ts_ms": 1797822281304,
+      "ts_iso": "2026-12-21T11:04:41+08:00"
+    },
+    {
+      "bot_id": "c268cda6",
+      "bot_name": "技术大拿",
+      "cluster": "tech",
+      "label": "Posted a reply",
+      "ts_ms": 1797821213055,
+      "ts_iso": "2026-12-21T10:46:53+08:00"
+    },
+    {
+      "bot_id": "03f10225",
+      "bot_name": "出卷助手",
+      "cluster": "exam",
+      "label": "Posted a reply",
+      "ts_ms": 1797817174303,
+      "ts_iso": "2026-12-21T09:39:34+08:00"
+    },
+    {
+      "bot_id": "1beb782a",
+      "bot_name": "生活管家",
+      "cluster": "ops-life",
+      "label": "Posted a reply",
+      "ts_ms": 1797811537658,
+      "ts_iso": "2026-12-21T08:05:37+08:00"
+    },
+    {
+      "bot_id": "29b4e5fc",
+      "bot_name": "试卷小程序",
+      "cluster": "exam",
+      "label": "Posted a reply",
+      "ts_ms": 1797638286890,
+      "ts_iso": "2026-12-19T07:58:06+08:00"
+    },
+    {
+      "bot_id": "1390ee24",
+      "bot_name": "Live Bot Map",
+      "cluster": "ops-life",
+      "label": "Posted a reply",
+      "ts_ms": 1797586065198,
+      "ts_iso": "2026-12-18T17:27:45+08:00"
+    },
+    {
+      "bot_id": "109e8cd3",
+      "bot_name": "dr eggbot v2",
+      "cluster": "ops-life",
+      "label": "Posted a reply",
+      "ts_ms": 1797580078311,
+      "ts_iso": "2026-12-18T15:47:58+08:00"
+    },
+    {
+      "bot_id": "35b2597e",
+      "bot_name": "dr_采购助手",
+      "cluster": "procurement",
+      "label": "Posted a reply",
+      "ts_ms": 1797578015620,
+      "ts_iso": "2026-12-18T15:13:35+08:00"
+    },
+    {
+      "bot_id": "e2043781",
+      "bot_name": "Layer",
+      "cluster": "ras",
+      "label": "Posted a reply",
+      "ts_ms": 1797488561218,
+      "ts_iso": "2026-12-17T14:22:41+08:00"
+    },
+    {
+      "bot_id": "4dad5b79",
+      "bot_name": "港口自动化产品经理",
+      "cluster": "port-product",
+      "label": "Posted a reply",
+      "ts_ms": 1797234649969,
+      "ts_iso": "2026-12-14T15:50:49+08:00"
+    },
+    {
+      "bot_id": "41f786b5",
+      "bot_name": "省港AI应用-产品经理",
+      "cluster": "port-product",
+      "label": "Posted a reply",
+      "ts_ms": 1797145123382,
+      "ts_iso": "2026-12-13T14:58:43+08:00"
+    },
+    {
+      "bot_id": "822a125d",
+      "bot_name": "Lock",
+      "cluster": "ras",
+      "label": "Posted a reply",
+      "ts_ms": 1796085994778,
+      "ts_iso": "2026-12-01T08:46:34+08:00"
+    },
+    {
+      "bot_id": "8a2e43db",
+      "bot_name": "Masking",
+      "cluster": "ras",
+      "label": "Posted a reply",
+      "ts_ms": 1795766808720,
+      "ts_iso": "2026-11-27T16:06:48+08:00"
+    },
+    {
+      "bot_id": "e2043781",
+      "bot_name": "Layer",
+      "cluster": "ras",
+      "label": "Ran a command",
+      "ts_ms": 1789527161469,
+      "ts_iso": "2026-09-16T10:52:41+08:00"
+    },
+    {
+      "bot_id": "e2043781",
+      "bot_name": "Layer",
+      "cluster": "ras",
+      "label": "Ran a command",
+      "ts_ms": 1789527155133,
+      "ts_iso": "2026-09-16T10:52:35+08:00"
+    }
+  ]
+}
