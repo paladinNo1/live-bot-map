@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T13:27:33+08:00",
-  "generated_at_ms": 1797830853041,
+  "generated_at": "2026-12-21T13:56:23+08:00",
+  "generated_at_ms": 1797832583457,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
-    "pulsing_bots": 0,
-    "active_24h_bots": 6,
-    "messages_1h": 0,
-    "messages_24h": 25,
+    "pulsing_bots": 1,
+    "active_24h_bots": 7,
+    "messages_1h": 4,
+    "messages_24h": 32,
     "total_routines": 0
   },
   "clusters": [
@@ -25,7 +25,7 @@
       "name": "设备采购",
       "color": "#f59e0b",
       "bot_count": 2,
-      "active_24h_count": 1
+      "active_24h_count": 2
     },
     {
       "id": "tech",
@@ -101,13 +101,13 @@
       "name": "dr_采购助手",
       "role": "负责港口项目设备采购支持，只做三件事：港口项目设备选型、查询设备官方参数并附可核验的官方来源、维护「采购明细台账」（按大类/品牌/型号分组，展开查看项目、数量、单价、日期、供应商，不设汇总区、不做金额合计）。",
       "cluster": "procurement",
-      "state": "dim",
+      "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797578015620,
-      "last_active_iso": "2026-12-18T15:13:35+08:00",
+      "last_active_ms": 1797820951197,
+      "last_active_iso": "2026-12-21T10:42:31+08:00",
       "messages_1h": 0,
-      "messages_24h": 0,
-      "messages_7d": 9,
+      "messages_24h": 3,
+      "messages_7d": 12,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -117,13 +117,13 @@
       "name": "采购助手",
       "role": "General-purpose assistant",
       "cluster": "procurement",
-      "state": "glowing",
+      "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797822281304,
-      "last_active_iso": "2026-12-21T11:04:41+08:00",
-      "messages_1h": 0,
-      "messages_24h": 7,
-      "messages_7d": 67,
+      "last_active_ms": 1797832163167,
+      "last_active_iso": "2026-12-21T13:49:23+08:00",
+      "messages_1h": 4,
+      "messages_24h": 11,
+      "messages_7d": 64,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -276,6 +276,14 @@
   "projects": [],
   "ticker": [
     {
+      "bot_id": "5b65b4f5",
+      "bot_name": "采购助手",
+      "cluster": "procurement",
+      "label": "Posted a reply",
+      "ts_ms": 1797832163167,
+      "ts_iso": "2026-12-21T13:49:23+08:00"
+    },
+    {
       "bot_id": "29b4e5fc",
       "bot_name": "试卷小程序",
       "cluster": "exam",
@@ -292,20 +300,20 @@
       "ts_iso": "2026-12-21T11:26:19+08:00"
     },
     {
-      "bot_id": "5b65b4f5",
-      "bot_name": "采购助手",
-      "cluster": "procurement",
-      "label": "Posted a reply",
-      "ts_ms": 1797822281304,
-      "ts_iso": "2026-12-21T11:04:41+08:00"
-    },
-    {
       "bot_id": "c268cda6",
       "bot_name": "技术大拿",
       "cluster": "tech",
       "label": "Posted a reply",
       "ts_ms": 1797821213055,
       "ts_iso": "2026-12-21T10:46:53+08:00"
+    },
+    {
+      "bot_id": "35b2597e",
+      "bot_name": "dr_采购助手",
+      "cluster": "procurement",
+      "label": "Posted a reply",
+      "ts_ms": 1797820951197,
+      "ts_iso": "2026-12-21T10:42:31+08:00"
     },
     {
       "bot_id": "03f10225",
@@ -330,14 +338,6 @@
       "label": "Posted a reply",
       "ts_ms": 1797580078311,
       "ts_iso": "2026-12-18T15:47:58+08:00"
-    },
-    {
-      "bot_id": "35b2597e",
-      "bot_name": "dr_采购助手",
-      "cluster": "procurement",
-      "label": "Posted a reply",
-      "ts_ms": 1797578015620,
-      "ts_iso": "2026-12-18T15:13:35+08:00"
     },
     {
       "bot_id": "e2043781",
