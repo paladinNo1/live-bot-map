@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T08:28:15+08:00",
-  "generated_at_ms": 1797899295866,
+  "generated_at": "2026-12-22T08:59:53+08:00",
+  "generated_at_ms": 1797901193448,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
     "pulsing_bots": 0,
-    "active_24h_bots": 6,
-    "messages_1h": 0,
-    "messages_24h": 39,
+    "active_24h_bots": 7,
+    "messages_1h": 1,
+    "messages_24h": 41,
     "total_routines": 0
   },
   "clusters": [
@@ -53,7 +53,7 @@
       "name": "Bot 管理与生活",
       "color": "#60a5fa",
       "bot_count": 3,
-      "active_24h_count": 1
+      "active_24h_count": 2
     },
     {
       "id": "other",
@@ -135,11 +135,11 @@
       "cluster": "tech",
       "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797821213055,
-      "last_active_iso": "2026-12-21T10:46:53+08:00",
+      "last_active_ms": 1797886189065,
+      "last_active_iso": "2026-12-22T04:49:49+08:00",
       "messages_1h": 0,
-      "messages_24h": 3,
-      "messages_7d": 26,
+      "messages_24h": 4,
+      "messages_7d": 21,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -171,7 +171,7 @@
       "last_active_iso": "2026-12-21T12:24:45+08:00",
       "messages_1h": 0,
       "messages_24h": 5,
-      "messages_7d": 57,
+      "messages_7d": 55,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -261,13 +261,13 @@
       "name": "生活管家",
       "role": "General-purpose assistant",
       "cluster": "ops-life",
-      "state": "dim",
+      "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797811537658,
-      "last_active_iso": "2026-12-21T08:05:37+08:00",
-      "messages_1h": 0,
-      "messages_24h": 0,
-      "messages_7d": 9,
+      "last_active_ms": 1797898206672,
+      "last_active_iso": "2026-12-22T08:10:06+08:00",
+      "messages_1h": 1,
+      "messages_24h": 1,
+      "messages_7d": 10,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -275,6 +275,22 @@
   ],
   "projects": [],
   "ticker": [
+    {
+      "bot_id": "1beb782a",
+      "bot_name": "生活管家",
+      "cluster": "ops-life",
+      "label": "Posted a reply",
+      "ts_ms": 1797898206672,
+      "ts_iso": "2026-12-22T08:10:06+08:00"
+    },
+    {
+      "bot_id": "c268cda6",
+      "bot_name": "技术大拿",
+      "cluster": "tech",
+      "label": "Posted a reply",
+      "ts_ms": 1797886189065,
+      "ts_iso": "2026-12-22T04:49:49+08:00"
+    },
     {
       "bot_id": "5b65b4f5",
       "bot_name": "采购助手",
@@ -300,14 +316,6 @@
       "ts_iso": "2026-12-21T11:26:19+08:00"
     },
     {
-      "bot_id": "c268cda6",
-      "bot_name": "技术大拿",
-      "cluster": "tech",
-      "label": "Posted a reply",
-      "ts_ms": 1797821213055,
-      "ts_iso": "2026-12-21T10:46:53+08:00"
-    },
-    {
       "bot_id": "35b2597e",
       "bot_name": "dr_采购助手",
       "cluster": "procurement",
@@ -322,14 +330,6 @@
       "label": "Posted a reply",
       "ts_ms": 1797817174303,
       "ts_iso": "2026-12-21T09:39:34+08:00"
-    },
-    {
-      "bot_id": "1beb782a",
-      "bot_name": "生活管家",
-      "cluster": "ops-life",
-      "label": "Posted a reply",
-      "ts_ms": 1797811537658,
-      "ts_iso": "2026-12-21T08:05:37+08:00"
     },
     {
       "bot_id": "109e8cd3",
