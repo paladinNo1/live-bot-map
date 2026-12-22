@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T11:56:47+08:00",
-  "generated_at_ms": 1797911807535,
+  "generated_at": "2026-12-22T12:28:40+08:00",
+  "generated_at_ms": 1797913720043,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
     "pulsing_bots": 0,
-    "active_24h_bots": 5,
+    "active_24h_bots": 4,
     "messages_1h": 0,
-    "messages_24h": 20,
+    "messages_24h": 15,
     "total_routines": 0
   },
   "clusters": [
@@ -39,7 +39,7 @@
       "name": "试卷工具",
       "color": "#34d399",
       "bot_count": 2,
-      "active_24h_count": 1
+      "active_24h_count": 0
     },
     {
       "id": "ras",
@@ -165,13 +165,13 @@
       "name": "试卷小程序",
       "role": "专门负责「试卷小程序」项目：做一个微信小程序，上传英语空白试卷（Word），并提供下载。",
       "cluster": "exam",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1797827085858,
       "last_active_iso": "2026-12-21T12:24:45+08:00",
       "messages_1h": 0,
-      "messages_24h": 5,
-      "messages_7d": 28,
+      "messages_24h": 0,
+      "messages_7d": 21,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
