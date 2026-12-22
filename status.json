@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T09:28:34+08:00",
-  "generated_at_ms": 1797902914679,
+  "generated_at": "2026-12-22T09:59:55+08:00",
+  "generated_at_ms": 1797904795704,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
     "pulsing_bots": 0,
     "active_24h_bots": 7,
-    "messages_1h": 0,
-    "messages_24h": 39,
+    "messages_1h": 1,
+    "messages_24h": 38,
     "total_routines": 0
   },
   "clusters": [
@@ -39,7 +39,7 @@
       "name": "试卷工具",
       "color": "#34d399",
       "bot_count": 2,
-      "active_24h_count": 2
+      "active_24h_count": 1
     },
     {
       "id": "ras",
@@ -53,7 +53,7 @@
       "name": "Bot 管理与生活",
       "color": "#60a5fa",
       "bot_count": 3,
-      "active_24h_count": 2
+      "active_24h_count": 3
     },
     {
       "id": "other",
@@ -149,12 +149,12 @@
       "name": "出卷助手",
       "role": "专做试卷提取、参考答案与一键出卷（Tracy_bot）。",
       "cluster": "exam",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1797817174303,
       "last_active_iso": "2026-12-21T09:39:34+08:00",
       "messages_1h": 0,
-      "messages_24h": 2,
+      "messages_24h": 0,
       "messages_7d": 10,
       "routines_count": 0,
       "routine_runs_24h": 0,
@@ -171,7 +171,7 @@
       "last_active_iso": "2026-12-21T12:24:45+08:00",
       "messages_1h": 0,
       "messages_24h": 5,
-      "messages_7d": 52,
+      "messages_7d": 48,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -229,13 +229,13 @@
       "name": "dr eggbot v2",
       "role": "Designs tight, single-job Grok Bots.",
       "cluster": "ops-life",
-      "state": "dim",
+      "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797580078311,
-      "last_active_iso": "2026-12-18T15:47:58+08:00",
-      "messages_1h": 0,
-      "messages_24h": 0,
-      "messages_7d": 32,
+      "last_active_ms": 1797902797468,
+      "last_active_iso": "2026-12-22T09:26:37+08:00",
+      "messages_1h": 1,
+      "messages_24h": 1,
+      "messages_7d": 33,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -275,6 +275,14 @@
   ],
   "projects": [],
   "ticker": [
+    {
+      "bot_id": "109e8cd3",
+      "bot_name": "dr eggbot v2",
+      "cluster": "ops-life",
+      "label": "Posted a reply",
+      "ts_ms": 1797902797468,
+      "ts_iso": "2026-12-22T09:26:37+08:00"
+    },
     {
       "bot_id": "1beb782a",
       "bot_name": "生活管家",
@@ -330,14 +338,6 @@
       "label": "Posted a reply",
       "ts_ms": 1797817174303,
       "ts_iso": "2026-12-21T09:39:34+08:00"
-    },
-    {
-      "bot_id": "109e8cd3",
-      "bot_name": "dr eggbot v2",
-      "cluster": "ops-life",
-      "label": "Posted a reply",
-      "ts_ms": 1797580078311,
-      "ts_iso": "2026-12-18T15:47:58+08:00"
     },
     {
       "bot_id": "e2043781",
