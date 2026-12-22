@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T10:54:54+08:00",
-  "generated_at_ms": 1797908094503,
+  "generated_at": "2026-12-22T11:22:29+08:00",
+  "generated_at_ms": 1797909749636,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
@@ -9,7 +9,7 @@
     "pulsing_bots": 0,
     "active_24h_bots": 6,
     "messages_1h": 0,
-    "messages_24h": 30,
+    "messages_24h": 22,
     "total_routines": 0
   },
   "clusters": [
@@ -122,7 +122,7 @@
       "last_active_ms": 1797836610416,
       "last_active_iso": "2026-12-21T15:03:30+08:00",
       "messages_1h": 0,
-      "messages_24h": 17,
+      "messages_24h": 12,
       "messages_7d": 67,
       "routines_count": 0,
       "routine_runs_24h": 0,
@@ -171,7 +171,7 @@
       "last_active_iso": "2026-12-21T12:24:45+08:00",
       "messages_1h": 0,
       "messages_24h": 5,
-      "messages_7d": 43,
+      "messages_7d": 36,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -250,7 +250,7 @@
       "last_active_ms": 1797823579824,
       "last_active_iso": "2026-12-21T11:26:19+08:00",
       "messages_1h": 0,
-      "messages_24h": 5,
+      "messages_24h": 2,
       "messages_7d": 17,
       "routines_count": 0,
       "routine_runs_24h": 0,
