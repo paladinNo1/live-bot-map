@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T11:22:29+08:00",
-  "generated_at_ms": 1797909749636,
+  "generated_at": "2026-12-22T11:56:47+08:00",
+  "generated_at_ms": 1797911807535,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
     "pulsing_bots": 0,
-    "active_24h_bots": 6,
+    "active_24h_bots": 5,
     "messages_1h": 0,
-    "messages_24h": 22,
+    "messages_24h": 20,
     "total_routines": 0
   },
   "clusters": [
@@ -53,7 +53,7 @@
       "name": "Bot 管理与生活",
       "color": "#60a5fa",
       "bot_count": 3,
-      "active_24h_count": 3
+      "active_24h_count": 2
     },
     {
       "id": "other",
@@ -171,7 +171,7 @@
       "last_active_iso": "2026-12-21T12:24:45+08:00",
       "messages_1h": 0,
       "messages_24h": 5,
-      "messages_7d": 36,
+      "messages_7d": 28,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -245,12 +245,12 @@
       "name": "Live Bot Map",
       "role": "Builds and keeps running a live, animated map of every bot you run, grouped by role, with an activity ticker…",
       "cluster": "ops-life",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1797823579824,
       "last_active_iso": "2026-12-21T11:26:19+08:00",
       "messages_1h": 0,
-      "messages_24h": 2,
+      "messages_24h": 0,
       "messages_7d": 17,
       "routines_count": 0,
       "routine_runs_24h": 0,
