@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T14:57:46+08:00",
-  "generated_at_ms": 1797922666339,
+  "generated_at": "2026-12-22T15:20:26+08:00",
+  "generated_at_ms": 1797924026466,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
     "pulsing_bots": 0,
-    "active_24h_bots": 4,
+    "active_24h_bots": 3,
     "messages_1h": 0,
-    "messages_24h": 6,
+    "messages_24h": 3,
     "total_routines": 0
   },
   "clusters": [
@@ -25,7 +25,7 @@
       "name": "设备采购",
       "color": "#f59e0b",
       "bot_count": 2,
-      "active_24h_count": 1
+      "active_24h_count": 0
     },
     {
       "id": "tech",
@@ -117,12 +117,12 @@
       "name": "采购助手",
       "role": "General-purpose assistant",
       "cluster": "procurement",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1797836610416,
       "last_active_iso": "2026-12-21T15:03:30+08:00",
       "messages_1h": 0,
-      "messages_24h": 3,
+      "messages_24h": 0,
       "messages_7d": 53,
       "routines_count": 0,
       "routine_runs_24h": 0,
