@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T08:27:00+08:00",
-  "generated_at_ms": 1797985620208,
+  "generated_at": "2026-12-23T08:55:04+08:00",
+  "generated_at_ms": 1797987304904,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
-    "pulsing_bots": 0,
-    "active_24h_bots": 1,
-    "messages_1h": 0,
-    "messages_24h": 1,
+    "pulsing_bots": 1,
+    "active_24h_bots": 2,
+    "messages_1h": 6,
+    "messages_24h": 7,
     "total_routines": 0
   },
   "clusters": [
@@ -53,7 +53,7 @@
       "name": "Bot 管理与生活",
       "color": "#60a5fa",
       "bot_count": 3,
-      "active_24h_count": 1
+      "active_24h_count": 2
     },
     {
       "id": "other",
@@ -261,13 +261,13 @@
       "name": "生活管家",
       "role": "General-purpose assistant",
       "cluster": "ops-life",
-      "state": "dim",
+      "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797898206672,
-      "last_active_iso": "2026-12-22T08:10:06+08:00",
-      "messages_1h": 0,
-      "messages_24h": 0,
-      "messages_7d": 9,
+      "last_active_ms": 1797986940858,
+      "last_active_iso": "2026-12-23T08:49:00+08:00",
+      "messages_1h": 6,
+      "messages_24h": 6,
+      "messages_7d": 15,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -276,20 +276,20 @@
   "projects": [],
   "ticker": [
     {
+      "bot_id": "1beb782a",
+      "bot_name": "生活管家",
+      "cluster": "ops-life",
+      "label": "Posted a reply",
+      "ts_ms": 1797986940858,
+      "ts_iso": "2026-12-23T08:49:00+08:00"
+    },
+    {
       "bot_id": "109e8cd3",
       "bot_name": "dr eggbot v2",
       "cluster": "ops-life",
       "label": "Posted a reply",
       "ts_ms": 1797902797468,
       "ts_iso": "2026-12-22T09:26:37+08:00"
-    },
-    {
-      "bot_id": "1beb782a",
-      "bot_name": "生活管家",
-      "cluster": "ops-life",
-      "label": "Posted a reply",
-      "ts_ms": 1797898206672,
-      "ts_iso": "2026-12-22T08:10:06+08:00"
     },
     {
       "bot_id": "c268cda6",
