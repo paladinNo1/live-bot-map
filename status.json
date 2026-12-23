@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T04:56:28+08:00",
-  "generated_at_ms": 1797972988662,
+  "generated_at": "2026-12-23T08:27:00+08:00",
+  "generated_at_ms": 1797985620208,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
     "pulsing_bots": 0,
-    "active_24h_bots": 2,
+    "active_24h_bots": 1,
     "messages_1h": 0,
-    "messages_24h": 2,
+    "messages_24h": 1,
     "total_routines": 0
   },
   "clusters": [
@@ -53,7 +53,7 @@
       "name": "Bot 管理与生活",
       "color": "#60a5fa",
       "bot_count": 3,
-      "active_24h_count": 2
+      "active_24h_count": 1
     },
     {
       "id": "other",
@@ -261,13 +261,13 @@
       "name": "生活管家",
       "role": "General-purpose assistant",
       "cluster": "ops-life",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1797898206672,
       "last_active_iso": "2026-12-22T08:10:06+08:00",
       "messages_1h": 0,
-      "messages_24h": 1,
-      "messages_7d": 10,
+      "messages_24h": 0,
+      "messages_7d": 9,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
