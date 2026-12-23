@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T09:20:21+08:00",
-  "generated_at_ms": 1797988821609,
+  "generated_at": "2026-12-23T09:57:50+08:00",
+  "generated_at_ms": 1797991070283,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
     "pulsing_bots": 1,
-    "active_24h_bots": 3,
-    "messages_1h": 8,
-    "messages_24h": 10,
+    "active_24h_bots": 2,
+    "messages_1h": 6,
+    "messages_24h": 12,
     "total_routines": 0
   },
   "clusters": [
@@ -53,7 +53,7 @@
       "name": "Bot 管理与生活",
       "color": "#60a5fa",
       "bot_count": 3,
-      "active_24h_count": 2
+      "active_24h_count": 1
     },
     {
       "id": "other",
@@ -87,11 +87,11 @@
       "cluster": "port-product",
       "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797988708918,
-      "last_active_iso": "2026-12-23T09:18:28+08:00",
-      "messages_1h": 3,
-      "messages_24h": 3,
-      "messages_7d": 3,
+      "last_active_ms": 1797990502533,
+      "last_active_iso": "2026-12-23T09:48:22+08:00",
+      "messages_1h": 6,
+      "messages_24h": 6,
+      "messages_7d": 6,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -123,7 +123,7 @@
       "last_active_iso": "2026-12-21T15:03:30+08:00",
       "messages_1h": 0,
       "messages_24h": 0,
-      "messages_7d": 39,
+      "messages_7d": 31,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -229,12 +229,12 @@
       "name": "dr eggbot v2",
       "role": "Designs tight, single-job Grok Bots.",
       "cluster": "ops-life",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1797902797468,
       "last_active_iso": "2026-12-22T09:26:37+08:00",
       "messages_1h": 0,
-      "messages_24h": 1,
+      "messages_24h": 0,
       "messages_7d": 33,
       "routines_count": 0,
       "routine_runs_24h": 0,
@@ -265,7 +265,7 @@
       "doing": "Posted a reply",
       "last_active_ms": 1797986940858,
       "last_active_iso": "2026-12-23T08:49:00+08:00",
-      "messages_1h": 5,
+      "messages_1h": 0,
       "messages_24h": 6,
       "messages_7d": 15,
       "routines_count": 0,
@@ -280,8 +280,8 @@
       "bot_name": "港口自动化产品经理",
       "cluster": "port-product",
       "label": "Posted a reply",
-      "ts_ms": 1797988708918,
-      "ts_iso": "2026-12-23T09:18:28+08:00"
+      "ts_ms": 1797990502533,
+      "ts_iso": "2026-12-23T09:48:22+08:00"
     },
     {
       "bot_id": "1beb782a",
