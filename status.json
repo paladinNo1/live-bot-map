@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T10:51:09+08:00",
-  "generated_at_ms": 1798080669689,
+  "generated_at": "2026-12-24T11:29:06+08:00",
+  "generated_at_ms": 1798082946350,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
-    "pulsing_bots": 0,
-    "active_24h_bots": 2,
-    "messages_1h": 0,
-    "messages_24h": 2,
+    "pulsing_bots": 1,
+    "active_24h_bots": 3,
+    "messages_1h": 7,
+    "messages_24h": 9,
     "total_routines": 0
   },
   "clusters": [
@@ -25,7 +25,7 @@
       "name": "设备采购",
       "color": "#f59e0b",
       "bot_count": 2,
-      "active_24h_count": 0
+      "active_24h_count": 1
     },
     {
       "id": "tech",
@@ -101,13 +101,13 @@
       "name": "dr_采购助手",
       "role": "负责港口项目设备采购支持，只做三件事：港口项目设备选型、查询设备官方参数并附可核验的官方来源、维护「采购明细台账」（按大类/品牌/型号分组，展开查看项目、数量、单价、日期、供应商，不设汇总区、不做金额合计）。",
       "cluster": "procurement",
-      "state": "dim",
+      "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797820951197,
-      "last_active_iso": "2026-12-21T10:42:31+08:00",
-      "messages_1h": 0,
-      "messages_24h": 0,
-      "messages_7d": 12,
+      "last_active_ms": 1798082382018,
+      "last_active_iso": "2026-12-24T11:19:42+08:00",
+      "messages_1h": 7,
+      "messages_24h": 7,
+      "messages_7d": 19,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -276,6 +276,14 @@
   "projects": [],
   "ticker": [
     {
+      "bot_id": "35b2597e",
+      "bot_name": "dr_采购助手",
+      "cluster": "procurement",
+      "label": "Posted a reply",
+      "ts_ms": 1798082382018,
+      "ts_iso": "2026-12-24T11:19:42+08:00"
+    },
+    {
       "bot_id": "109e8cd3",
       "bot_name": "dr eggbot v2",
       "cluster": "ops-life",
@@ -330,14 +338,6 @@
       "label": "Posted a reply",
       "ts_ms": 1797823579824,
       "ts_iso": "2026-12-21T11:26:19+08:00"
-    },
-    {
-      "bot_id": "35b2597e",
-      "bot_name": "dr_采购助手",
-      "cluster": "procurement",
-      "label": "Posted a reply",
-      "ts_ms": 1797820951197,
-      "ts_iso": "2026-12-21T10:42:31+08:00"
     },
     {
       "bot_id": "03f10225",
