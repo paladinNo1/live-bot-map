@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T14:50:24+08:00",
-  "generated_at_ms": 1798095024244,
+  "generated_at": "2026-12-24T15:26:26+08:00",
+  "generated_at_ms": 1798097186456,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
-    "pulsing_bots": 0,
+    "pulsing_bots": 1,
     "active_24h_bots": 5,
-    "messages_1h": 13,
-    "messages_24h": 35,
+    "messages_1h": 5,
+    "messages_24h": 40,
     "total_routines": 0
   },
   "clusters": [
@@ -103,11 +103,11 @@
       "cluster": "procurement",
       "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798093053868,
-      "last_active_iso": "2026-12-24T14:17:33+08:00",
-      "messages_1h": 13,
-      "messages_24h": 28,
-      "messages_7d": 40,
+      "last_active_ms": 1798094017019,
+      "last_active_iso": "2026-12-24T14:33:37+08:00",
+      "messages_1h": 2,
+      "messages_24h": 30,
+      "messages_7d": 42,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -261,13 +261,13 @@
       "name": "生活管家",
       "role": "General-purpose assistant",
       "cluster": "ops-life",
-      "state": "glowing",
+      "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798071162866,
-      "last_active_iso": "2026-12-24T08:12:42+08:00",
-      "messages_1h": 0,
-      "messages_24h": 1,
-      "messages_7d": 12,
+      "last_active_ms": 1798097082086,
+      "last_active_iso": "2026-12-24T15:24:42+08:00",
+      "messages_1h": 3,
+      "messages_24h": 4,
+      "messages_7d": 15,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -276,12 +276,20 @@
   "projects": [],
   "ticker": [
     {
+      "bot_id": "1beb782a",
+      "bot_name": "生活管家",
+      "cluster": "ops-life",
+      "label": "Posted a reply",
+      "ts_ms": 1798097082086,
+      "ts_iso": "2026-12-24T15:24:42+08:00"
+    },
+    {
       "bot_id": "35b2597e",
       "bot_name": "dr_采购助手",
       "cluster": "procurement",
       "label": "Posted a reply",
-      "ts_ms": 1798093053868,
-      "ts_iso": "2026-12-24T14:17:33+08:00"
+      "ts_ms": 1798094017019,
+      "ts_iso": "2026-12-24T14:33:37+08:00"
     },
     {
       "bot_id": "5b65b4f5",
@@ -306,14 +314,6 @@
       "label": "Posted a reply",
       "ts_ms": 1798075933297,
       "ts_iso": "2026-12-24T09:32:13+08:00"
-    },
-    {
-      "bot_id": "1beb782a",
-      "bot_name": "生活管家",
-      "cluster": "ops-life",
-      "label": "Posted a reply",
-      "ts_ms": 1798071162866,
-      "ts_iso": "2026-12-24T08:12:42+08:00"
     },
     {
       "bot_id": "4dad5b79",
