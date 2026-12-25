@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T12:51:28+08:00",
-  "generated_at_ms": 1798174288154,
+  "generated_at": "2026-12-25T13:29:55+08:00",
+  "generated_at_ms": 1798176595303,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
     "pulsing_bots": 0,
     "active_24h_bots": 3,
-    "messages_1h": 3,
-    "messages_24h": 37,
+    "messages_1h": 4,
+    "messages_24h": 38,
     "total_routines": 0
   },
   "clusters": [
@@ -135,11 +135,11 @@
       "cluster": "tech",
       "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798173211614,
-      "last_active_iso": "2026-12-25T12:33:31+08:00",
-      "messages_1h": 3,
-      "messages_24h": 3,
-      "messages_7d": 16,
+      "last_active_ms": 1798173546607,
+      "last_active_iso": "2026-12-25T12:39:06+08:00",
+      "messages_1h": 4,
+      "messages_24h": 4,
+      "messages_7d": 11,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -235,7 +235,7 @@
       "last_active_iso": "2026-12-24T09:32:13+08:00",
       "messages_1h": 0,
       "messages_24h": 0,
-      "messages_7d": 34,
+      "messages_7d": 32,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -280,8 +280,8 @@
       "bot_name": "技术大拿",
       "cluster": "tech",
       "label": "Posted a reply",
-      "ts_ms": 1798173211614,
-      "ts_iso": "2026-12-25T12:33:31+08:00"
+      "ts_ms": 1798173546607,
+      "ts_iso": "2026-12-25T12:39:06+08:00"
     },
     {
       "bot_id": "1beb782a",
