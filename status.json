@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T16:51:25+08:00",
-  "generated_at_ms": 1798188685456,
+  "generated_at": "2026-12-25T17:23:52+08:00",
+  "generated_at_ms": 1798190632357,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
     "pulsing_bots": 0,
-    "active_24h_bots": 3,
+    "active_24h_bots": 2,
     "messages_1h": 0,
-    "messages_24h": 29,
+    "messages_24h": 26,
     "total_routines": 0
   },
   "clusters": [
@@ -25,7 +25,7 @@
       "name": "设备采购",
       "color": "#f59e0b",
       "bot_count": 2,
-      "active_24h_count": 1
+      "active_24h_count": 0
     },
     {
       "id": "tech",
@@ -101,12 +101,12 @@
       "name": "dr_采购助手",
       "role": "负责港口项目设备采购支持，只做三件事：港口项目设备选型、查询设备官方参数并附可核验的官方来源、维护「采购明细台账」（按大类/品牌/型号分组，展开查看项目、数量、单价、日期、供应商，不设汇总区、不做金额合计）。",
       "cluster": "procurement",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1798102339430,
       "last_active_iso": "2026-12-24T16:52:19+08:00",
       "messages_1h": 0,
-      "messages_24h": 3,
+      "messages_24h": 0,
       "messages_7d": 39,
       "routines_count": 0,
       "routine_runs_24h": 0,
@@ -251,7 +251,7 @@
       "last_active_iso": "2026-12-21T11:26:19+08:00",
       "messages_1h": 0,
       "messages_24h": 0,
-      "messages_7d": 13,
+      "messages_7d": 6,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
