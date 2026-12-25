@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T10:59:36+08:00",
-  "generated_at_ms": 1798167576782,
+  "generated_at": "2026-12-25T11:21:02+08:00",
+  "generated_at_ms": 1798168862641,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
@@ -9,7 +9,7 @@
     "pulsing_bots": 0,
     "active_24h_bots": 4,
     "messages_1h": 0,
-    "messages_24h": 54,
+    "messages_24h": 47,
     "total_routines": 0
   },
   "clusters": [
@@ -106,7 +106,7 @@
       "last_active_ms": 1798102339430,
       "last_active_iso": "2026-12-24T16:52:19+08:00",
       "messages_1h": 0,
-      "messages_24h": 36,
+      "messages_24h": 29,
       "messages_7d": 48,
       "routines_count": 0,
       "routine_runs_24h": 0,
