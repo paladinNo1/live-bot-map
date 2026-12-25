@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T15:26:22+08:00",
-  "generated_at_ms": 1798183582019,
+  "generated_at": "2026-12-25T15:59:20+08:00",
+  "generated_at_ms": 1798185560351,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
-    "pulsing_bots": 1,
+    "pulsing_bots": 0,
     "active_24h_bots": 3,
     "messages_1h": 9,
-    "messages_24h": 35,
+    "messages_24h": 29,
     "total_routines": 0
   },
   "clusters": [
@@ -133,7 +133,7 @@
       "name": "技术大拿",
       "role": "General-purpose assistant",
       "cluster": "tech",
-      "state": "pulsing",
+      "state": "glowing",
       "doing": "Posted a reply",
       "last_active_ms": 1798183278912,
       "last_active_iso": "2026-12-25T15:21:18+08:00",
@@ -235,7 +235,7 @@
       "last_active_iso": "2026-12-24T09:32:13+08:00",
       "messages_1h": 0,
       "messages_24h": 0,
-      "messages_7d": 14,
+      "messages_7d": 2,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -266,7 +266,7 @@
       "last_active_ms": 1798163711721,
       "last_active_iso": "2026-12-25T09:55:11+08:00",
       "messages_1h": 0,
-      "messages_24h": 10,
+      "messages_24h": 4,
       "messages_7d": 24,
       "routines_count": 0,
       "routine_runs_24h": 0,
