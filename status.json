@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T14:51:22+08:00",
-  "generated_at_ms": 1798181482201,
+  "generated_at": "2026-12-25T15:26:22+08:00",
+  "generated_at_ms": 1798183582019,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
-    "pulsing_bots": 0,
+    "pulsing_bots": 1,
     "active_24h_bots": 3,
-    "messages_1h": 4,
-    "messages_24h": 29,
+    "messages_1h": 9,
+    "messages_24h": 35,
     "total_routines": 0
   },
   "clusters": [
@@ -107,7 +107,7 @@
       "last_active_iso": "2026-12-24T16:52:19+08:00",
       "messages_1h": 0,
       "messages_24h": 6,
-      "messages_7d": 43,
+      "messages_7d": 39,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -133,13 +133,13 @@
       "name": "技术大拿",
       "role": "General-purpose assistant",
       "cluster": "tech",
-      "state": "glowing",
+      "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798179280343,
-      "last_active_iso": "2026-12-25T14:14:40+08:00",
-      "messages_1h": 4,
-      "messages_24h": 10,
-      "messages_7d": 17,
+      "last_active_ms": 1798183278912,
+      "last_active_iso": "2026-12-25T15:21:18+08:00",
+      "messages_1h": 9,
+      "messages_24h": 19,
+      "messages_7d": 26,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -235,7 +235,7 @@
       "last_active_iso": "2026-12-24T09:32:13+08:00",
       "messages_1h": 0,
       "messages_24h": 0,
-      "messages_7d": 15,
+      "messages_7d": 14,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -266,7 +266,7 @@
       "last_active_ms": 1798163711721,
       "last_active_iso": "2026-12-25T09:55:11+08:00",
       "messages_1h": 0,
-      "messages_24h": 13,
+      "messages_24h": 10,
       "messages_7d": 24,
       "routines_count": 0,
       "routine_runs_24h": 0,
@@ -280,8 +280,8 @@
       "bot_name": "技术大拿",
       "cluster": "tech",
       "label": "Posted a reply",
-      "ts_ms": 1798179280343,
-      "ts_iso": "2026-12-25T14:14:40+08:00"
+      "ts_ms": 1798183278912,
+      "ts_iso": "2026-12-25T15:21:18+08:00"
     },
     {
       "bot_id": "1beb782a",
