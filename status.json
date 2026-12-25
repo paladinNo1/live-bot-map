@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T09:29:40+08:00",
-  "generated_at_ms": 1798162180527,
+  "generated_at": "2026-12-25T09:57:05+08:00",
+  "generated_at_ms": 1798163825332,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 13,
-    "pulsing_bots": 0,
-    "active_24h_bots": 5,
-    "messages_1h": 0,
-    "messages_24h": 52,
+    "pulsing_bots": 1,
+    "active_24h_bots": 4,
+    "messages_1h": 3,
+    "messages_24h": 54,
     "total_routines": 0
   },
   "clusters": [
@@ -53,7 +53,7 @@
       "name": "Bot 管理与生活",
       "color": "#60a5fa",
       "bot_count": 3,
-      "active_24h_count": 2
+      "active_24h_count": 1
     },
     {
       "id": "other",
@@ -229,12 +229,12 @@
       "name": "dr eggbot v2",
       "role": "Designs tight, single-job Grok Bots.",
       "cluster": "ops-life",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1798075933297,
       "last_active_iso": "2026-12-24T09:32:13+08:00",
       "messages_1h": 0,
-      "messages_24h": 1,
+      "messages_24h": 0,
       "messages_7d": 34,
       "routines_count": 0,
       "routine_runs_24h": 0,
@@ -261,13 +261,13 @@
       "name": "生活管家",
       "role": "General-purpose assistant",
       "cluster": "ops-life",
-      "state": "glowing",
+      "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798157733847,
-      "last_active_iso": "2026-12-25T08:15:33+08:00",
-      "messages_1h": 0,
-      "messages_24h": 10,
-      "messages_7d": 21,
+      "last_active_ms": 1798163711721,
+      "last_active_iso": "2026-12-25T09:55:11+08:00",
+      "messages_1h": 3,
+      "messages_24h": 13,
+      "messages_7d": 24,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -280,8 +280,8 @@
       "bot_name": "生活管家",
       "cluster": "ops-life",
       "label": "Posted a reply",
-      "ts_ms": 1798157733847,
-      "ts_iso": "2026-12-25T08:15:33+08:00"
+      "ts_ms": 1798163711721,
+      "ts_iso": "2026-12-25T09:55:11+08:00"
     },
     {
       "bot_id": "35b2597e",
