@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T08:25:38+08:00",
-  "generated_at_ms": 1798244738547,
+  "generated_at": "2026-12-26T08:55:57+08:00",
+  "generated_at_ms": 1798246557567,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
@@ -155,7 +155,7 @@
       "last_active_iso": "2026-12-21T09:39:34+08:00",
       "messages_1h": 0,
       "messages_24h": 0,
-      "messages_7d": 5,
+      "messages_7d": 4,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
