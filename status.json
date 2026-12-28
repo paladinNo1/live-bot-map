@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T15:28:05+08:00",
-  "generated_at_ms": 1798442885918,
+  "generated_at": "2026-12-28T16:26:02+08:00",
+  "generated_at_ms": 1798446362190,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
-    "total_bots": 13,
-    "pulsing_bots": 0,
-    "active_24h_bots": 0,
-    "messages_1h": 0,
-    "messages_24h": 0,
+    "total_bots": 14,
+    "pulsing_bots": 1,
+    "active_24h_bots": 2,
+    "messages_1h": 2,
+    "messages_24h": 3,
     "total_routines": 0
   },
   "clusters": [
@@ -53,14 +53,14 @@
       "name": "Bot 管理与生活",
       "color": "#60a5fa",
       "bot_count": 3,
-      "active_24h_count": 0
+      "active_24h_count": 1
     },
     {
       "id": "other",
       "name": "其他 / 未分组",
       "color": "#94a3b8",
-      "bot_count": 0,
-      "active_24h_count": 0
+      "bot_count": 1,
+      "active_24h_count": 1
     }
   ],
   "bots": [
@@ -261,13 +261,29 @@
       "name": "生活管家",
       "role": "General-purpose assistant",
       "cluster": "ops-life",
-      "state": "dim",
+      "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798330155460,
-      "last_active_iso": "2026-12-27T08:09:15+08:00",
+      "last_active_ms": 1798416536114,
+      "last_active_iso": "2026-12-28T08:08:56+08:00",
       "messages_1h": 0,
-      "messages_24h": 0,
-      "messages_7d": 23,
+      "messages_24h": 1,
+      "messages_7d": 24,
+      "routines_count": 0,
+      "routine_runs_24h": 0,
+      "projects": []
+    },
+    {
+      "id": "a1e46cc1",
+      "name": "Copy Humanizer",
+      "role": "Edits and rewrites drafts, emails, and pages so they read like a person wrote them.",
+      "cluster": "other",
+      "state": "pulsing",
+      "doing": "Posted a reply",
+      "last_active_ms": 1798446208788,
+      "last_active_iso": "2026-12-28T16:23:28+08:00",
+      "messages_1h": 2,
+      "messages_24h": 2,
+      "messages_7d": 2,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -276,12 +292,20 @@
   "projects": [],
   "ticker": [
     {
+      "bot_id": "a1e46cc1",
+      "bot_name": "Copy Humanizer",
+      "cluster": "other",
+      "label": "Posted a reply",
+      "ts_ms": 1798446208788,
+      "ts_iso": "2026-12-28T16:23:28+08:00"
+    },
+    {
       "bot_id": "1beb782a",
       "bot_name": "生活管家",
       "cluster": "ops-life",
       "label": "Posted a reply",
-      "ts_ms": 1798330155460,
-      "ts_iso": "2026-12-27T08:09:15+08:00"
+      "ts_ms": 1798416536114,
+      "ts_iso": "2026-12-28T08:08:56+08:00"
     },
     {
       "bot_id": "c268cda6",
