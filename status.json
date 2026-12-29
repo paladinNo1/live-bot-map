@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T17:22:31+08:00",
-  "generated_at_ms": 1798536151262,
+  "generated_at": "2026-12-29T18:22:13+08:00",
+  "generated_at_ms": 1798539733345,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
@@ -9,7 +9,7 @@
     "pulsing_bots": 0,
     "active_24h_bots": 6,
     "messages_1h": 0,
-    "messages_24h": 23,
+    "messages_24h": 26,
     "total_routines": 0
   },
   "clusters": [
@@ -135,11 +135,11 @@
       "cluster": "tech",
       "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798491322645,
-      "last_active_iso": "2026-12-29T04:55:22+08:00",
+      "last_active_ms": 1798530371599,
+      "last_active_iso": "2026-12-29T15:46:11+08:00",
       "messages_1h": 0,
-      "messages_24h": 1,
-      "messages_7d": 25,
+      "messages_24h": 4,
+      "messages_7d": 28,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -292,6 +292,14 @@
   "projects": [],
   "ticker": [
     {
+      "bot_id": "c268cda6",
+      "bot_name": "技术大拿",
+      "cluster": "tech",
+      "label": "Posted a reply",
+      "ts_ms": 1798530371599,
+      "ts_iso": "2026-12-29T15:46:11+08:00"
+    },
+    {
       "bot_id": "03f10225",
       "bot_name": "出卷助手",
       "cluster": "exam",
@@ -330,14 +338,6 @@
       "label": "Posted a reply",
       "ts_ms": 1798503212347,
       "ts_iso": "2026-12-29T08:13:32+08:00"
-    },
-    {
-      "bot_id": "c268cda6",
-      "bot_name": "技术大拿",
-      "cluster": "tech",
-      "label": "Posted a reply",
-      "ts_ms": 1798491322645,
-      "ts_iso": "2026-12-29T04:55:22+08:00"
     },
     {
       "bot_id": "35b2597e",
