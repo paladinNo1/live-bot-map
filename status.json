@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T09:56:29+08:00",
-  "generated_at_ms": 1798509389540,
+  "generated_at": "2026-12-29T10:21:11+08:00",
+  "generated_at_ms": 1798510871976,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 14,
-    "pulsing_bots": 0,
-    "active_24h_bots": 4,
-    "messages_1h": 1,
-    "messages_24h": 20,
+    "pulsing_bots": 1,
+    "active_24h_bots": 5,
+    "messages_1h": 4,
+    "messages_24h": 23,
     "total_routines": 0
   },
   "clusters": [
@@ -18,7 +18,7 @@
       "name": "港口产品",
       "color": "#38bdf8",
       "bot_count": 2,
-      "active_24h_count": 0
+      "active_24h_count": 1
     },
     {
       "id": "procurement",
@@ -85,13 +85,13 @@
       "name": "港口自动化产品经理",
       "role": "General-purpose assistant",
       "cluster": "port-product",
-      "state": "dim",
+      "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1797991392710,
-      "last_active_iso": "2026-12-23T10:03:12+08:00",
-      "messages_1h": 0,
-      "messages_24h": 0,
-      "messages_7d": 8,
+      "last_active_ms": 1798510621968,
+      "last_active_iso": "2026-12-29T10:17:01+08:00",
+      "messages_1h": 3,
+      "messages_24h": 3,
+      "messages_7d": 11,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -292,6 +292,14 @@
   "projects": [],
   "ticker": [
     {
+      "bot_id": "4dad5b79",
+      "bot_name": "港口自动化产品经理",
+      "cluster": "port-product",
+      "label": "Posted a reply",
+      "ts_ms": 1798510621968,
+      "ts_iso": "2026-12-29T10:17:01+08:00"
+    },
+    {
       "bot_id": "109e8cd3",
       "bot_name": "dr eggbot v2",
       "cluster": "ops-life",
@@ -338,14 +346,6 @@
       "label": "Posted a reply",
       "ts_ms": 1798085544533,
       "ts_iso": "2026-12-24T12:12:24+08:00"
-    },
-    {
-      "bot_id": "4dad5b79",
-      "bot_name": "港口自动化产品经理",
-      "cluster": "port-product",
-      "label": "Posted a reply",
-      "ts_ms": 1797991392710,
-      "ts_iso": "2026-12-23T10:03:12+08:00"
     },
     {
       "bot_id": "29b4e5fc",
