@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T10:58:19+08:00",
-  "generated_at_ms": 1798513099838,
+  "generated_at": "2026-12-29T11:21:01+08:00",
+  "generated_at_ms": 1798514461030,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
@@ -9,7 +9,7 @@
     "pulsing_bots": 1,
     "active_24h_bots": 5,
     "messages_1h": 12,
-    "messages_24h": 32,
+    "messages_24h": 35,
     "total_routines": 0
   },
   "clusters": [
@@ -87,11 +87,11 @@
       "cluster": "port-product",
       "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798513080732,
-      "last_active_iso": "2026-12-29T10:58:00+08:00",
+      "last_active_ms": 1798514201036,
+      "last_active_iso": "2026-12-29T11:16:41+08:00",
       "messages_1h": 10,
-      "messages_24h": 10,
-      "messages_7d": 18,
+      "messages_24h": 13,
+      "messages_7d": 21,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -296,8 +296,8 @@
       "bot_name": "港口自动化产品经理",
       "cluster": "port-product",
       "label": "Posted a reply",
-      "ts_ms": 1798513080732,
-      "ts_iso": "2026-12-29T10:58:00+08:00"
+      "ts_ms": 1798514201036,
+      "ts_iso": "2026-12-29T11:16:41+08:00"
     },
     {
       "bot_id": "a1e46cc1",
