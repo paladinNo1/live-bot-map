@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T10:28:52+08:00",
-  "generated_at_ms": 1798597732850,
+  "generated_at": "2026-12-30T10:56:25+08:00",
+  "generated_at_ms": 1798599385752,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 14,
     "pulsing_bots": 0,
-    "active_24h_bots": 6,
-    "messages_1h": 1,
-    "messages_24h": 21,
+    "active_24h_bots": 5,
+    "messages_1h": 0,
+    "messages_24h": 14,
     "total_routines": 0
   },
   "clusters": [
@@ -60,7 +60,7 @@
       "name": "其他 / 未分组",
       "color": "#94a3b8",
       "bot_count": 1,
-      "active_24h_count": 1
+      "active_24h_count": 0
     }
   ],
   "bots": [
@@ -90,7 +90,7 @@
       "last_active_ms": 1798514201036,
       "last_active_iso": "2026-12-29T11:16:41+08:00",
       "messages_1h": 0,
-      "messages_24h": 9,
+      "messages_24h": 4,
       "messages_7d": 13,
       "routines_count": 0,
       "routine_runs_24h": 0,
@@ -233,7 +233,7 @@
       "doing": "Posted a reply",
       "last_active_ms": 1798594349533,
       "last_active_iso": "2026-12-30T09:32:29+08:00",
-      "messages_1h": 1,
+      "messages_1h": 0,
       "messages_24h": 1,
       "messages_7d": 3,
       "routines_count": 0,
@@ -277,12 +277,12 @@
       "name": "Copy Humanizer",
       "role": "Edits and rewrites drafts, emails, and pages so they read like a person wrote them.",
       "cluster": "other",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1798512395438,
       "last_active_iso": "2026-12-29T10:46:35+08:00",
       "messages_1h": 0,
-      "messages_24h": 2,
+      "messages_24h": 0,
       "messages_7d": 19,
       "routines_count": 0,
       "routine_runs_24h": 0,
