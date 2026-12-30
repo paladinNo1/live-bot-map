@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T10:56:25+08:00",
-  "generated_at_ms": 1798599385752,
+  "generated_at": "2026-12-30T11:29:48+08:00",
+  "generated_at_ms": 1798601388881,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 14,
     "pulsing_bots": 0,
-    "active_24h_bots": 5,
+    "active_24h_bots": 4,
     "messages_1h": 0,
-    "messages_24h": 14,
+    "messages_24h": 10,
     "total_routines": 0
   },
   "clusters": [
@@ -18,7 +18,7 @@
       "name": "港口产品",
       "color": "#38bdf8",
       "bot_count": 2,
-      "active_24h_count": 1
+      "active_24h_count": 0
     },
     {
       "id": "procurement",
@@ -85,12 +85,12 @@
       "name": "港口自动化产品经理",
       "role": "General-purpose assistant",
       "cluster": "port-product",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1798514201036,
       "last_active_iso": "2026-12-29T11:16:41+08:00",
       "messages_1h": 0,
-      "messages_24h": 4,
+      "messages_24h": 0,
       "messages_7d": 13,
       "routines_count": 0,
       "routine_runs_24h": 0,
