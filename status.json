@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T15:29:21+08:00",
-  "generated_at_ms": 1798702161825,
+  "generated_at": "2026-12-31T15:54:56+08:00",
+  "generated_at_ms": 1798703696126,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 14,
     "pulsing_bots": 0,
     "active_24h_bots": 4,
-    "messages_1h": 0,
-    "messages_24h": 41,
+    "messages_1h": 3,
+    "messages_24h": 40,
     "total_routines": 0
   },
   "clusters": [
@@ -87,11 +87,11 @@
       "cluster": "port-product",
       "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798679824687,
-      "last_active_iso": "2026-12-31T09:17:04+08:00",
-      "messages_1h": 0,
-      "messages_24h": 16,
-      "messages_7d": 29,
+      "last_active_ms": 1798702747243,
+      "last_active_iso": "2026-12-31T15:39:07+08:00",
+      "messages_1h": 3,
+      "messages_24h": 15,
+      "messages_7d": 32,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -267,7 +267,7 @@
       "last_active_iso": "2026-12-31T08:10:04+08:00",
       "messages_1h": 0,
       "messages_24h": 1,
-      "messages_7d": 16,
+      "messages_7d": 10,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -292,6 +292,14 @@
   "projects": [],
   "ticker": [
     {
+      "bot_id": "4dad5b79",
+      "bot_name": "港口自动化产品经理",
+      "cluster": "port-product",
+      "label": "Posted a reply",
+      "ts_ms": 1798702747243,
+      "ts_iso": "2026-12-31T15:39:07+08:00"
+    },
+    {
       "bot_id": "03f10225",
       "bot_name": "出卷助手",
       "cluster": "exam",
@@ -306,14 +314,6 @@
       "label": "Posted a reply",
       "ts_ms": 1798680726428,
       "ts_iso": "2026-12-31T09:32:06+08:00"
-    },
-    {
-      "bot_id": "4dad5b79",
-      "bot_name": "港口自动化产品经理",
-      "cluster": "port-product",
-      "label": "Posted a reply",
-      "ts_ms": 1798679824687,
-      "ts_iso": "2026-12-31T09:17:04+08:00"
     },
     {
       "bot_id": "1beb782a",
