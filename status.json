@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T10:55:13+08:00",
-  "generated_at_ms": 1798685713582,
+  "generated_at": "2026-12-31T11:20:46+08:00",
+  "generated_at_ms": 1798687246339,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 14,
-    "pulsing_bots": 0,
+    "pulsing_bots": 1,
     "active_24h_bots": 5,
-    "messages_1h": 0,
-    "messages_24h": 30,
+    "messages_1h": 6,
+    "messages_24h": 36,
     "total_routines": 0
   },
   "clusters": [
@@ -107,7 +107,7 @@
       "last_active_iso": "2026-12-30T13:31:47+08:00",
       "messages_1h": 0,
       "messages_24h": 3,
-      "messages_7d": 39,
+      "messages_7d": 32,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -149,13 +149,13 @@
       "name": "出卷助手",
       "role": "专做试卷提取、参考答案与一键出卷（Tracy_bot）。",
       "cluster": "exam",
-      "state": "glowing",
+      "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798681851389,
-      "last_active_iso": "2026-12-31T09:50:51+08:00",
-      "messages_1h": 0,
-      "messages_24h": 9,
-      "messages_7d": 14,
+      "last_active_ms": 1798686647307,
+      "last_active_iso": "2026-12-31T11:10:47+08:00",
+      "messages_1h": 6,
+      "messages_24h": 15,
+      "messages_7d": 20,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -296,8 +296,8 @@
       "bot_name": "出卷助手",
       "cluster": "exam",
       "label": "Posted a reply",
-      "ts_ms": 1798681851389,
-      "ts_iso": "2026-12-31T09:50:51+08:00"
+      "ts_ms": 1798686647307,
+      "ts_iso": "2026-12-31T11:10:47+08:00"
     },
     {
       "bot_id": "109e8cd3",
