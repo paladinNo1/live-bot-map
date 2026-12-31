@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T09:29:16+08:00",
-  "generated_at_ms": 1798680556354,
+  "generated_at": "2026-12-31T09:50:42+08:00",
+  "generated_at_ms": 1798681842616,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 14,
-    "pulsing_bots": 0,
-    "active_24h_bots": 4,
-    "messages_1h": 3,
-    "messages_24h": 19,
+    "pulsing_bots": 1,
+    "active_24h_bots": 5,
+    "messages_1h": 14,
+    "messages_24h": 29,
     "total_routines": 0
   },
   "clusters": [
@@ -39,7 +39,7 @@
       "name": "试卷工具",
       "color": "#34d399",
       "bot_count": 2,
-      "active_24h_count": 0
+      "active_24h_count": 1
     },
     {
       "id": "ras",
@@ -87,11 +87,11 @@
       "cluster": "port-product",
       "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798679721712,
-      "last_active_iso": "2026-12-31T09:15:21+08:00",
-      "messages_1h": 3,
-      "messages_24h": 14,
-      "messages_7d": 27,
+      "last_active_ms": 1798679824687,
+      "last_active_iso": "2026-12-31T09:17:04+08:00",
+      "messages_1h": 5,
+      "messages_24h": 16,
+      "messages_7d": 29,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -149,13 +149,13 @@
       "name": "出卷助手",
       "role": "专做试卷提取、参考答案与一键出卷（Tracy_bot）。",
       "cluster": "exam",
-      "state": "dim",
+      "state": "pulsing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798526330486,
-      "last_active_iso": "2026-12-29T14:38:50+08:00",
-      "messages_1h": 0,
-      "messages_24h": 0,
-      "messages_7d": 5,
+      "last_active_ms": 1798681820905,
+      "last_active_iso": "2026-12-31T09:50:20+08:00",
+      "messages_1h": 8,
+      "messages_24h": 8,
+      "messages_7d": 13,
       "routines_count": 0,
       "routine_runs_24h": 0,
       "projects": []
@@ -231,9 +231,9 @@
       "cluster": "ops-life",
       "state": "glowing",
       "doing": "Posted a reply",
-      "last_active_ms": 1798594349533,
-      "last_active_iso": "2026-12-30T09:32:29+08:00",
-      "messages_1h": 0,
+      "last_active_ms": 1798680726428,
+      "last_active_iso": "2026-12-31T09:32:06+08:00",
+      "messages_1h": 1,
       "messages_24h": 1,
       "messages_7d": 3,
       "routines_count": 0,
@@ -292,12 +292,28 @@
   "projects": [],
   "ticker": [
     {
+      "bot_id": "03f10225",
+      "bot_name": "出卷助手",
+      "cluster": "exam",
+      "label": "Posted a reply",
+      "ts_ms": 1798681820905,
+      "ts_iso": "2026-12-31T09:50:20+08:00"
+    },
+    {
+      "bot_id": "109e8cd3",
+      "bot_name": "dr eggbot v2",
+      "cluster": "ops-life",
+      "label": "Posted a reply",
+      "ts_ms": 1798680726428,
+      "ts_iso": "2026-12-31T09:32:06+08:00"
+    },
+    {
       "bot_id": "4dad5b79",
       "bot_name": "港口自动化产品经理",
       "cluster": "port-product",
       "label": "Posted a reply",
-      "ts_ms": 1798679721712,
-      "ts_iso": "2026-12-31T09:15:21+08:00"
+      "ts_ms": 1798679824687,
+      "ts_iso": "2026-12-31T09:17:04+08:00"
     },
     {
       "bot_id": "1beb782a",
@@ -316,28 +332,12 @@
       "ts_iso": "2026-12-30T13:31:47+08:00"
     },
     {
-      "bot_id": "109e8cd3",
-      "bot_name": "dr eggbot v2",
-      "cluster": "ops-life",
-      "label": "Posted a reply",
-      "ts_ms": 1798594349533,
-      "ts_iso": "2026-12-30T09:32:29+08:00"
-    },
-    {
       "bot_id": "c268cda6",
       "bot_name": "技术大拿",
       "cluster": "tech",
       "label": "Posted a reply",
       "ts_ms": 1798530371599,
       "ts_iso": "2026-12-29T15:46:11+08:00"
-    },
-    {
-      "bot_id": "03f10225",
-      "bot_name": "出卷助手",
-      "cluster": "exam",
-      "label": "Posted a reply",
-      "ts_ms": 1798526330486,
-      "ts_iso": "2026-12-29T14:38:50+08:00"
     },
     {
       "bot_id": "a1e46cc1",
