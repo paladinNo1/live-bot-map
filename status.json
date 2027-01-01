@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T11:29:21+08:00",
-  "generated_at_ms": 1798774161304,
+  "generated_at": "2027-01-01T11:55:03+08:00",
+  "generated_at_ms": 1798775703458,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 14,
     "pulsing_bots": 0,
-    "active_24h_bots": 3,
+    "active_24h_bots": 2,
     "messages_1h": 0,
-    "messages_24h": 11,
+    "messages_24h": 8,
     "total_routines": 0
   },
   "clusters": [
@@ -39,7 +39,7 @@
       "name": "试卷工具",
       "color": "#34d399",
       "bot_count": 2,
-      "active_24h_count": 1
+      "active_24h_count": 0
     },
     {
       "id": "ras",
@@ -149,12 +149,12 @@
       "name": "出卷助手",
       "role": "专做试卷提取、参考答案与一键出卷（Tracy_bot）。",
       "cluster": "exam",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1798688075071,
       "last_active_iso": "2026-12-31T11:34:35+08:00",
       "messages_1h": 0,
-      "messages_24h": 3,
+      "messages_24h": 0,
       "messages_7d": 28,
       "routines_count": 0,
       "routine_runs_24h": 0,
