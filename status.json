@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T15:53:44+08:00",
-  "generated_at_ms": 1798790024029,
+  "generated_at": "2027-01-01T16:21:26+08:00",
+  "generated_at_ms": 1798791686062,
   "timezone": "Asia/Shanghai",
   "timezone_abbr": "UTC+8",
   "summary": {
     "total_bots": 14,
     "pulsing_bots": 0,
-    "active_24h_bots": 2,
+    "active_24h_bots": 0,
     "messages_1h": 0,
-    "messages_24h": 5,
+    "messages_24h": 0,
     "total_routines": 0
   },
   "clusters": [
@@ -18,7 +18,7 @@
       "name": "港口产品",
       "color": "#38bdf8",
       "bot_count": 2,
-      "active_24h_count": 1
+      "active_24h_count": 0
     },
     {
       "id": "procurement",
@@ -32,7 +32,7 @@
       "name": "技术研发",
       "color": "#a78bfa",
       "bot_count": 1,
-      "active_24h_count": 1
+      "active_24h_count": 0
     },
     {
       "id": "exam",
@@ -85,12 +85,12 @@
       "name": "港口自动化产品经理",
       "role": "General-purpose assistant",
       "cluster": "port-product",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1798704417973,
       "last_active_iso": "2026-12-31T16:06:57+08:00",
       "messages_1h": 0,
-      "messages_24h": 2,
+      "messages_24h": 0,
       "messages_7d": 34,
       "routines_count": 0,
       "routine_runs_24h": 0,
@@ -133,12 +133,12 @@
       "name": "技术大拿",
       "role": "General-purpose assistant",
       "cluster": "tech",
-      "state": "glowing",
+      "state": "dim",
       "doing": "Posted a reply",
       "last_active_ms": 1798704064557,
       "last_active_iso": "2026-12-31T16:01:04+08:00",
       "messages_1h": 0,
-      "messages_24h": 3,
+      "messages_24h": 0,
       "messages_7d": 7,
       "routines_count": 0,
       "routine_runs_24h": 0,
